@@ -1,0 +1,72 @@
+[
+  {
+    "category": "Admissions",
+    "question": "How do I apply for admission?",
+    "answer": "Submit the application through the university's official admissions portal and follow the instructions and document checklist published for the current intake.",
+    "source": "Official university admissions portal",
+    "keywords": ["admission", "apply", "application", "portal", "intake"]
+  },
+  {
+    "category": "Admissions",
+    "question": "What documents are needed for admission?",
+    "answer": "The admission portal or official notice lists the required documents. Keep academic certificates, identity documents, photographs, and any category or entrance-exam certificates ready in the requested format.",
+    "source": "Official admission notice and document checklist",
+    "keywords": ["documents", "certificate", "identity", "photos", "entrance"]
+  },
+  {
+    "category": "Fees",
+    "question": "How can I pay my tuition fees?",
+    "answer": "Use the fee-payment instructions and payment link published in the official student portal or by the accounts office. Always save the transaction receipt.",
+    "source": "Official student portal and accounts office",
+    "keywords": ["fees", "tuition", "payment", "pay", "receipt"]
+  },
+  {
+    "category": "Examinations",
+    "question": "Where can I find the examination timetable?",
+    "answer": "Check the latest official examination notice or the examination section of the university website or student portal.",
+    "source": "Official examination notice",
+    "keywords": ["exam", "examination", "timetable", "schedule", "date"]
+  },
+  {
+    "category": "Academics",
+    "question": "How do I check attendance requirements?",
+    "answer": "Review the current academic regulations and your course portal. For a specific attendance concern, contact the course coordinator or academic office.",
+    "source": "Official academic regulations",
+    "keywords": ["attendance", "present", "absent", "academic", "minimum"]
+  },
+  {
+    "category": "Scholarships",
+    "question": "How can I learn about scholarships?",
+    "answer": "Check the official scholarship or financial-aid section for eligibility, deadlines, required documents, and application instructions.",
+    "source": "Official scholarship and financial-aid office",
+    "keywords": ["scholarship", "financial aid", "eligibility", "grant", "funding"]
+  },
+  {
+    "category": "Hostel",
+    "question": "How do I apply for hostel accommodation?",
+    "answer": "Follow the hostel accommodation process published in the official student portal or hostel office notice and submit the required documents before the stated deadline.",
+    "source": "Official hostel office",
+    "keywords": ["hostel", "accommodation", "room", "residence", "stay"]
+  },
+  {
+    "category": "Library",
+    "question": "How can I borrow books from the library?",
+    "answer": "Use your valid student library account and follow the library's borrowing rules, including issue periods and renewal procedures.",
+    "source": "University library rules",
+    "keywords": ["library", "books", "borrow", "issue", "renew"]
+  },
+  {
+    "category": "Placements",
+    "question": "How do I register for placements?",
+    "answer": "Register through the official placement portal or placement cell according to the eligibility and document instructions announced for each opportunity.",
+    "source": "Official placement cell",
+    "keywords": ["placement", "job", "internship", "career", "register"]
+  },
+  {
+    "category": "Campus Services",
+    "question": "Who should I contact for a student ID card?",
+    "answer": "Contact the student records or administration office through the official contact details published on the university website.",
+    "source": "Official student records or administration office",
+    "keywords": ["student id", "identity card", "card", "records", "administration"]
+  }
+]
